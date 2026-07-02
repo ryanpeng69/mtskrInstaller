@@ -1,0 +1,16 @@
+name: mtskrinstaller
+description: ${description}
+prefix: mtskrinstaller
+version: ${version}
+
+main: io.github.ryanpeng69.mtskrinstaller.Plugin
+api-version: '1.20.5'
+
+authors: [RyanPeng69]
+website: https://mtskr.up.railway.app
+
+commands:
+  mtskrinstallerjar:
+    description: Installer for MTskR scripts and languages.
+    permission: op
+    usage: /mtskrinstallerjar [download|update|requirements|<locale_codes>]
